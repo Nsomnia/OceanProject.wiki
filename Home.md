@@ -14,7 +14,7 @@ A project to simulate an ocean in UE4 with the most realism and features as poss
 *Check out the Trello board for a roadmap and the forum thread for discussion, both found on the mainpage and the repos root _README.md_*
 
 ## I'm a good c++ coder or have a great blueprint I think should be added how do I contribute?
-**Fork the repo, or contact @DotCam on the forums or here.**
+*Fork the repo, or contact @DotCam on the forums or here.*
 
 ###### Last edited by Nsomnia Mar 13, 2015
 
