@@ -8,9 +8,9 @@ A project to simulate an ocean in UE4 with the most realism and features as poss
 ## F.A.Q
 
 1. How Do I Add Buouyancy?       
-**Add the BuyoancyMovement component to the actor and adjust as needed.**
+*Add the BuyoancyMovement component to the actor and adjust as needed.*
 
 2. Whats planned and can I request features?
-**Check out the Trello board for a roadmap and the forum thread for discussion, both found on the mainpage and the repos root _README.md_**
+*Check out the Trello board for a roadmap and the forum thread for discussion, both found on the mainpage and the repos root _README.md_*
 
 ###### Last edited by Nsomnia Mar 13, 2015
