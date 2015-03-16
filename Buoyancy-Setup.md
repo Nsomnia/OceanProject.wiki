@@ -1,0 +1,9 @@
+To use the buoyancy code from the plugin for an object, you will first need to create a new blueprint based on Actor. Open up the blueprint and in the components tab first add a _**StaticMesh Component**_, and then add a _**Buoyancy Movement Component**_.
+
+Select the Static Mesh component and then in the details panel set the Static Mesh property to the mesh you want to use. Next scroll down the details panel until you find the Physics section and enable _**Simulate Physics**_.
+
+The next part may not be necessary depending on your static mesh, but look at the _**Mass in Kg**_ value to see if it makes sense for the size of your object. If the mesh has a lot of open areas (such as the example buoy) you will want to lower the value to something more realistic. To modify the object's mass, select the _**Override Mass**_ option and enter a new value into the _**Mass in Kg**_ field.
+
+Now that the mesh is properly set up select the Buoyancy Movement Component you created earlier and then in the details panel press the small + sign 4 times to add in 4 test points. For each point we will be entering a location that is relevant to the parent (static mesh) in a box or diamond shape. 
+
+NOTE - This is only the partial documentation, to make this simpler I am going to create a basic blueprint with the components added, as well as the script to add the debug spheres. This way you will be able to create a new blueprint based off of this basic blueprint, currently you will need to copy the blueprint construction script and Event graph nodes over to your new blueprint to enable the debug spheres, which make placing the test point locations very simple. Will continue this wiki page in a moment.
