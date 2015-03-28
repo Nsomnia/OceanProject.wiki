@@ -1,20 +1,17 @@
-##### Welcome to the OceanProject wiki!
+# Welcome to the OceanProject wiki!
 
-All data will be kept here until DotCam and the team decide to spread out pages.
-
-# Unreal Engine 4 Community Ocean Project 
+## Unreal Engine 4 Community Ocean Project 
 A project to simulate an ocean in UE4 with the most realism and features as possible.
 
 ## F.A.Q
 
-1. How Do I Add Buouyancy?       
-*Add the BuyoancyMovement component to the actor and adjust as needed.*
+### Whats planned and how can I request features?
+To request new features please visit the discussion thread on [the UE4 forums here](https://forums.unrealengine.com/showthread.php?42092-Community-Project-WIP-Weather-amp-Ocean-Water-Shader) and create a new post with your idea.
+To vote on features that have already been requested [check out the Trello board here](https://trello.com/b/7dzOdkvw/ue4-ocean-weather-project).
 
-2. Whats planned and can I request features?
-*Check out the Trello board for a roadmap and the forum thread for discussion, both found on the mainpage and the repos root _README.md_*
+### How can I contribute to the project?
+Fork the repo to your account and make your changes to the code, materials, meshes, textures, or any other part of the project and then submit a Pull Request along with some information on the changes you have made. We will discuss the changes, provide feedback and merge them into the project when ready.
 
-## I'm a good c++ coder or have a great blueprint I think should be added how do I contribute?
-*Fork the repo, or contact @DotCam on the forums or here.*
+If you want to contribute more than a few features, please contact DotCam either [here on GitHub](https://github.com/dotcamdev) or [through a PM on the UE4 Forums](https://forums.unrealengine.com/member.php?5439-DotCam) to discuss being added as a contributor.
 
-###### Last edited by Nsomnia Mar 13, 2015
-
+###### Last edited by DotCam 03-28-2015
