@@ -1,7 +1,7 @@
-To use the buoyancy code from the plugin for an object, you will first need to create a new blueprint based on Actor. Open up the blueprint and in the components tab first add a _**StaticMesh Component**_, and then add a _**Buoyancy Movement Component**_.
+To use the buoyancy code from the plugin for an object, you will first need to create a new blueprint based on Actor. Open up the blueprint and in the components tab first add a _**StaticMesh**_ Component, and then add a _**BuoyancyForce**_ Component.
 
-Select the Static Mesh component and then in the details panel set the Static Mesh property to the mesh you want to use. Next scroll down the details panel until you find the Physics section and enable _**Simulate Physics**_.
+Select the Static Mesh component and then in the details panel set the Static Mesh property to the mesh you want to use, such as a boat or other buoyant object. Next scroll down the details panel until you find the Physics section and enable _**Simulate Physics**_.
 
-The next part may not be necessary depending on your static mesh, but look at the _**Mass in Kg**_ value to see if it makes sense for the size of your object. If the mesh has a lot of open areas (such as the example buoy) you will want to lower the value to something more realistic. To modify the object's mass, select the _**Override Mass**_ option and enter a new value into the _**Mass in Kg**_ field.
+Now that the mesh is properly set up select the BuoyancyForce Component you created earlier and then in the details panel press the small + sign 4 times to add in 4 test points (more if the object is elongated in one direction). For each point we will be entering a location that is relevant to the parent (static mesh) in a box or rectangular pattern. 
 
-Now that the mesh is properly set up select the Buoyancy Movement Component you created earlier and then in the details panel press the small + sign 4 times to add in 4 test points. For each point we will be entering a location that is relevant to the parent (static mesh) in a box or diamond shape. To see an example of this open up the BP_Buoy asset and with the viewport tab open select the BuoyancyMovementComponent from the components tab. With it selected ... WIP - More will be added shortly
+WIP - More will be added shortly
