@@ -32,3 +32,8 @@ http://sourceforge.net/directory/os:windows/?q=submarine%20simulation
 http://simship.codeplex.com/ - SimShip is a basic simulation of ship motion in regular waves, written in C# 3.5 and XNA 3.1 with Visual Studio 2008 by Edouard Halbert.
 http://www.irimo.ir/parameters/weather/modules/cdk/upload/content/general_content/File/kotobolomjavi/Advanced%20Ocean%20Modelling.pdf - Advanced Ocean Modelling using Open Source Software
 http://gamasutra.com/view/news/263237/Water_interaction_model_for_boats_in_video_games_Part_2.php - **great** series on basic and intermediate boat vs water interaction simulation with algorithims  and formulas
+
+##Breaking Waves
+The following two papers from the parent projects trello
+http://matthias-mueller-fischer.ch/publications/breakingWaves.pdf
+http://www.cs.uu.nl/docs/vakken/mssw/papers/STAR/A%20Survey%20of%20Ocean%20Simulation%20and%20Rendering%20Techniques.pdf
