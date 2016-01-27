@@ -1,4 +1,5 @@
 # Welcome to the UE4 OceanProject wiki!
+Note: See Nsomnias Fork Homepage [here](https://github.com/Nsomnia/OceanProject/wiki/Nsomnias-Fork-Home)
 This project aims to simulate an ocean in UE4 with as much realism as possible, and a custom SkyDome with weather effects. Some of the current features include:
 * Gerstner Waves generated using the displacement calculations found in GPU Gems from Nvidia.
 * Translucent water material with depth based opacity, real-time SubSurface Scattering (SSS) based on the sun position, displacement & normal maps for smaller surface waves, foam generation, and much more
